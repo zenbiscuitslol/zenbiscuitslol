@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=A277FF&background=15141B&center=true&vCenter=true&width=600&lines=Pranin+Edward;Student+%40+TUM+%26+42+Heilbronn;Learning+C+%26+Low-Level+Programming" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=1000&color=A277FF&background=15141B&center=true&vCenter=true&width=800&lines=Pranin+Edward;Student+%40+HHN+%26+42+Heilbronn;Learning+C+%26+Low-Level+Programming" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -9,7 +9,7 @@
 
 Welcome to my GitHub! I'm a passionate learner, builder, and problem-solver exploring the world of computer engineering and beyond.
 
-Student at TUM and 42 Heilbronn.
+Student at HHN and 42 Heilbronn.
 
 <br/>
 
@@ -19,10 +19,10 @@ Student at TUM and 42 Heilbronn.
 
 ---
 
-### 🚀 What I'm Working On
-- 🧠 Learning C and low-level programming
-- 📚 Studying data structures, algorithms, and system design
-- ⚙️ Experimenting with open-source projects and contributing when I can
+### What I'm Working On
+-  Learning C and low-level programming
+-  Studying data structures, algorithms, and system design
+-  Experimenting with open-source projects and contributing when I can
 
 ### 🛠 Tech Stack
 
@@ -35,18 +35,6 @@ Student at TUM and 42 Heilbronn.
 ![Git](https://img.shields.io/badge/Git-15141B?style=for-the-badge&logo=git&logoColor=FF6767&labelColor=15141B)
 ![Linux](https://img.shields.io/badge/Linux-15141B?style=for-the-badge&logo=linux&logoColor=EDECEE&labelColor=15141B)
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=zenbiscuitslol&show_icons=true&count_private=true&theme=transparent&title_color=A277FF&text_color=EDECEE&icon_color=61FFCA&bg_color=15141B&border_color=A277FF" alt="Pranin's GitHub stats" />
-</a>
-<a href="https://github.com/anuraghazra/github-readme-stats">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=zenbiscuitslol&layout=compact&theme=transparent&title_color=A277FF&text_color=EDECEE&icon_color=61FFCA&bg_color=15141B&border_color=A277FF" alt="Pranin's top languages" />
-</a>
-
-</div>
 
 ---
 
