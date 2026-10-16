@@ -13,7 +13,7 @@ Student at HHN and 42 Heilbronn.
 
 <br/>
 
-[![Discord](https://img.shields.io/badge/Discord-zenbiscuitslol-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/zenbiscuitslol)
+[![Email](https://img.shields.io/badge/Email-contact%40praninedward.me-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@praninedward.me)
 
 </div>
 
@@ -39,4 +39,4 @@ Student at HHN and 42 Heilbronn.
 ---
 
 ### 📬 Let's Connect
-- Discord: `zenbiscuitslol`
+- Email: [contact@praninedward.me](mailto:contact@praninedward.me)
