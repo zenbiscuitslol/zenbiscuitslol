@@ -35,9 +35,3 @@ Student at HHN and 42 Heilbronn.
 ![CSS3](https://img.shields.io/badge/CSS3-15141B?style=for-the-badge&logo=css3&logoColor=82E2FF&labelColor=15141B)
 ![Git](https://img.shields.io/badge/Git-15141B?style=for-the-badge&logo=git&logoColor=FF6767&labelColor=15141B)
 ![Linux](https://img.shields.io/badge/Linux-15141B?style=for-the-badge&logo=linux&logoColor=EDECEE&labelColor=15141B)
-
-
----
-
-### 📬 Let's Connect
-- Email: [contact@praninedward.me](mailto:contact@praninedward.me)
