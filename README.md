@@ -14,6 +14,7 @@ Student at HHN and 42 Heilbronn.
 <br/>
 
 [![Email](https://img.shields.io/badge/Email-contact%40praninedward.me-5865F2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@praninedward.me)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/zenbiscuitslol)
 
 </div>
 
